@@ -99,12 +99,10 @@ Used a laptop with mouse/trackpad to access the webapp.
 
 # Reflection / Initial Thoughts
 
-Although all participants were able to complete the tasks, most tasks were not completed within the target time. Keyboard-only users found the system more challenging because they had to move backwards and forwards across the page, which led to higher completion times for each task.
+Due to the lack of an undo feature, our participants had to waste time manually recreating deleted tasks. This led to significantly higher times and caused the highest delay during the pilot, along with visible frustration when mistakes were made.
 
-Due to the lack of an undo feature, participants had to spend extra time manually recreating deleted tasks. This caused the highest delay in the pilot study and also led to visible frustration, especially when the wrong task was deleted by mistake.
+Mouse and keyboard users were able to complete tasks more efficiently than keyboard-only users. For keyboard-only users, it was more challenging having to move backwards and forwards on the page, which led to increased completion times.
 
-Mouse and keyboard users were able to complete the tasks more efficiently than the keyboard-only user. However, some actions were still slower than expected because the interface was not always clear. For example, searching took extra time because the search feature and button functions were not immediately obvious.
+While users were able to modify tasks, there was no clear edit button. This meant people had to delete and recreate tasks instead, resulting in longer and inconsistent completion times across participants.
 
-While users were able to modify tasks, there was no clear edit button. This meant that some participants had to delete and recreate tasks instead, which made the process longer and caused inconsistent completion times across participants.
-
-Although the system was fully usable, the data from the metrics table and the comments made by participants show that accessibility and usability gaps made the experience slower and less intuitive. The main improvements needed are adding a clear edit feature, adding an undo delete option, improving contrast and making button placement more obvious.
+Though the system was fully usable, the data from the table and comments made by the participants show that accessibility gaps made the experience slower and less intuitive. The main issues were the lack of undo, unclear editing options, contrast problems, and difficulty navigating efficiently with only a keyboard.
