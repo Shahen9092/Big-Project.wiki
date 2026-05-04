@@ -52,8 +52,3 @@ Adding an undo delete button improves the system because it gives users a way to
 
 Before the fix, deleting a task removed it straight away.
 
-```text
-User clicks delete
-Task is removed
-No undo option is shown
-User has to recreate the task manually
