@@ -13,3 +13,12 @@ Key features include:
 - Data visualisation and performance insights
 
 This wiki documents our design process, including user research, system design, and development decisions made throughout the project.
+
+## Wiki Contents
+
+1. [Personas](Personas)
+2. [Job Stories](Job-Stories)
+3. [Database Design](Database-Design)
+4. [System Architecture](System-Architecture)
+5. [Design Decisions](Design-Decisions)
+6. [Evaluation and Reflection](Evaluation-and-Reflection)
