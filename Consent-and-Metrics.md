@@ -28,7 +28,6 @@ Used keyboard-only to access the webapp.
 
 **Notes:**
 
-- Skip link was present, so the participant could move directly to the main content.
 - Participant was able to find the client dashboard, but took extra time locating the correct client progress section.
 - Exercise search was completed successfully, but the participant expected the body part filter to be more obvious.
 - Logging a workout took longer than expected because the participant had to tab through several input fields.
