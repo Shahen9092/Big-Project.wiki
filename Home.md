@@ -16,10 +16,10 @@ This wiki documents our design process, including user research, system design, 
 
 ## Wiki Contents
 
-1. Personas  
-2. Job Stories  
-3. Database Design  
-4. Class Diagram  
-5. System Architecture  
-6. Design Decisions  
-7. Evaluation and Reflection  
+1. [Personas](Personas)  
+2. [Job Stories](Job-Stories)  
+3. [Database Design](Database-Design)  
+4. [Class Diagram](Class-Diagram)  
+5. [System Architecture](System-Architecture)  
+6. [Design Decisions](Design-Decisions)  
+7. [Evaluation and Reflection](Evaluation-and-Reflection)  
