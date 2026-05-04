@@ -14,12 +14,3 @@ Key features include:
 
 This wiki documents our design process, including user research, system design, and development decisions made throughout the project.
 
-## Wiki Contents
-
-1. [Personas](Personas)  
-2. [Job Stories](Job-Stories)  
-3. [Database Design](Database-Design)  
-4. [Class Diagram](Class-Diagram)  
-5. [System Architecture](System-Architecture)  
-6. [Design Decisions](Design-Decisions)  
-7. [Evaluation and Reflection](Evaluation-and-Reflection)  
