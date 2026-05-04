@@ -4,7 +4,7 @@
 
 - [Home](Home)
 
-## Requirements and User Research
+## User Research
 
 - [Personas](Personas)
 - [Job Stories](Job-Stories)
@@ -16,8 +16,13 @@
 - [Database Design](Database-Design)
 - [Class Diagram](Class-Diagram)
 
-## Evaluation
+## Pilot Testing
 
 - [Pilot Study](Pilot-Study)
 - [Consent and Metrics](Consent-and-Metrics)
+- [Findings and Fixes](Findings-and-Fixes)
+- [Second Pilot](Second-Pilot)
+
+## Final Evaluation
+
 - [Evaluation and Reflection](Evaluation-and-Reflection)
