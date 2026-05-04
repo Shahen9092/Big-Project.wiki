@@ -99,16 +99,12 @@ Used a laptop with mouse/trackpad to access the webapp.
 
 # Reflection / Initial Thoughts
 
-The pilot study showed that all participants were able to complete the tasks, but most tasks took longer than the target time. This suggests that the system was usable, but not yet efficient or intuitive enough.
+Although all participants were able to complete the tasks, most tasks were not completed within the target time. Keyboard-only users found the system more challenging because they had to move backwards and forwards across the page, which led to higher completion times for each task.
 
-Keyboard-only use was especially challenging. The keyboard-only participant had to move backwards and forwards through the page more often, which increased completion times and made the experience feel slower. Although the skip link helped the participant move directly to the main content, other parts of the interface still needed clearer focus order, better button placement, and stronger visual contrast.
+Due to the lack of an undo feature, participants had to spend extra time manually recreating deleted tasks. This caused the highest delay in the pilot study and also led to visible frustration, especially when the wrong task was deleted by mistake.
 
-The largest issue was the lack of an undo feature. When participants made a mistake while deleting a task, they had to manually recreate the deleted task. This caused the highest delay in the study and led to visible frustration. This shows that an undo feature would be very useful because accidental deletion is a realistic user error.
+Mouse and keyboard users were able to complete the tasks more efficiently than the keyboard-only user. However, some actions were still slower than expected because the interface was not always clear. For example, searching took extra time because the search feature and button functions were not immediately obvious.
 
-The edit task also took longer than expected. While users were able to modify tasks, the lack of a clear edit button meant some participants had to delete and recreate tasks instead. This made the process slower and more inconsistent across participants.
+While users were able to modify tasks, there was no clear edit button. This meant that some participants had to delete and recreate tasks instead, which made the process longer and caused inconsistent completion times across participants.
 
-The search task was completed more quickly than the other tasks, but users still took slightly longer than the target time. This suggests that the search feature was useful, but it could be made more visible and easier to identify.
-
-Readability was also a concern. Participants could complete the task, but contrast issues and unclear button visibility made the interface slower to use. This shows that accessibility improvements are needed, especially for users who rely on keyboard navigation or need clearer visual cues.
-
-Overall, the system was functional, but the pilot study highlighted several usability and accessibility issues. The main improvements needed are a clear edit button, an undo delete feature, better contrast, clearer button placement, and improved keyboard navigation.
+Although the system was fully usable, the data from the metrics table and the comments made by participants show that accessibility and usability gaps made the experience slower and less intuitive. The main improvements needed are adding a clear edit feature, adding an undo delete option, improving contrast and making button placement more obvious.
