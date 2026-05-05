@@ -195,15 +195,14 @@ Get simple and reliable fitness guidance.
 
 ---
 
-# How These Personas Influenced the System
+# System features influenced by our Personas
 
-The personas were used to guide the main design decisions for the fitness tracking system. Each persona represents a different user need, which helped shape the features, layout, and evaluation tasks.
+The personas were used make decisions on the design for the fitness tracking system. Each persona represents a different user need, which helped with coming up with all the features we wanted to include.
 
 | Persona | Main Need | System Feature Influenced |
 |---|---|---|
 | Personal Trainer | Needs to monitor progress efficiently | Progress tracking, summary statistics, and dashboard-style views |
 | Gym Beginner | Needs help understanding which exercises train each body part | Exercise search and filtering by body part |
-| University Student | Needs to log workouts quickly because of a busy schedule | Simple workout logging with sets, repetitions, and weight fields |
+| University Student | Needs to log workouts quickly because of a busy schedule | Simple workout logging with sets, repetitions and weights |
 | Casual Fitness User | Needs simple guidance without being overwhelmed | Clear layout, simple wording, and easy-to-follow recommendations |
 
-These personas also influenced the job stories and pilot study tasks. For example, the gym beginner persona influenced the exercise search task, while the university student persona influenced the quick workout logging task. This helped ensure that the system was designed around real user needs rather than only technical functionality.
