@@ -55,10 +55,10 @@ Monitor and improve client training programmes efficiently.
 **Overview**
 
 **Name:** Alex Carter  
-**Age:** 20  
-**Role:** University Student  
+**Age:** 16
+**Role:** College Student  
 
-Alex Carter is a university student who has recently started going to the gym more consistently. He wants to improve his fitness and build muscle, but he is still unsure about which exercises train specific body parts. Alex is comfortable using technology, but he often lacks motivation and can struggle to stay consistent without clear guidance and visible progress.
+Alex Carter is a college student who has recently started going to the gym more consistently. He wants to improve his fitness and build muscle, but he is still unsure about which exercises train specific body parts. Alex is comfortable using technology, but he often lacks motivation and can struggle to stay consistent without clear guidance and visible progress.
 
 **Pain Points**
 
@@ -103,7 +103,7 @@ Build a consistent and effective workout routine with clear guidance on which ex
 
 **Name:** Daniel Morgan  
 **Age:** 20  
-**Role:** University Student  
+**Role:** Busy University Student  
 
 Daniel is a university student who wants to stay consistent with fitness while balancing lectures, coursework, part-time work, and social commitments. He wants to track his workouts and progress, but he does not want the process to take too much time. He needs a system that helps him quickly log exercises, review progress, and stay motivated.
 
@@ -151,7 +151,7 @@ Track fitness progress while managing a busy student lifestyle.
 **Overview**
 
 **Name:** Maya Thompson  
-**Age:** 21  
+**Age:** 27  
 **Role:** Casual Fitness User  
 
 Maya wants to improve her fitness but finds it difficult to know where to start. She often sees different advice online about workouts, nutrition, and routines, which makes fitness feel confusing. Maya seeks simple, reliable, and practical guidance that helps her exercise without overthinking every decision.
@@ -192,3 +192,18 @@ Get simple and reliable fitness guidance.
 - Does not want long, complex fitness explanations.
 - Does not want conflicting advice from multiple sources.
 - Does not need advanced performance analytics.
+
+---
+
+# How These Personas Influenced the System
+
+The personas were used to guide the main design decisions for the fitness tracking system. Each persona represents a different user need, which helped shape the features, layout, and evaluation tasks.
+
+| Persona | Main Need | System Feature Influenced |
+|---|---|---|
+| Personal Trainer | Needs to monitor progress efficiently | Progress tracking, summary statistics, and dashboard-style views |
+| Gym Beginner | Needs help understanding which exercises train each body part | Exercise search and filtering by body part |
+| University Student | Needs to log workouts quickly because of a busy schedule | Simple workout logging with sets, repetitions, and weight fields |
+| Casual Fitness User | Needs simple guidance without being overwhelmed | Clear layout, simple wording, and easy-to-follow recommendations |
+
+These personas also influenced the job stories and pilot study tasks. For example, the gym beginner persona influenced the exercise search task, while the university student persona influenced the quick workout logging task. This helped ensure that the system was designed around real user needs rather than only technical functionality.
