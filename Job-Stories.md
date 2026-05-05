@@ -11,7 +11,7 @@ This page outlines the main job stories for the fitness tracking system. Each jo
 When I am managing multiple clients at the same time,<br>
 I want to view all my clients from one dashboard,<br>
 So I can quickly check their progress and activity,<br>
-Because switching between spreadsheets and messages is time-consuming and easy to lose track of.
+Because switching between spreadsheets and messages is time-consuming.
 
 ---
 
@@ -29,16 +29,16 @@ Because manually checking each client’s progress takes too much time.
 When I am reviewing a client’s training progress,<br>
 I want to see summary statistics and performance trends,<br>
 So I can understand whether their programme is working,<br>
-Because long-term progress is difficult to judge from individual workout logs.
+Because long-term progress is difficult to judge without graphs.
 
 ---
 
 ## Story 4
 
 When I create a workout plan for a client,<br>
-I want to assign structured exercises, sets, and repetitions,<br>
+I want to assign structured exercises, sets and repetitions,<br>
 So the client knows exactly what they need to do,<br>
-Because unclear plans can lead to inconsistent training and poor progress.
+Because no plans can lead to poor progress.
 
 ---
 
@@ -58,14 +58,14 @@ Because I do not always know which exercises train which muscles.
 When I am looking at an exercise,<br>
 I want to see what body part it targets,<br>
 So I can understand why the exercise is useful,<br>
-Because I am still learning how to build a balanced workout.
+Because I am still learning on making a workout.
 
 ---
 
 ## Story 7
 
 When I lose motivation to keep training,<br>
-I want to see my completed workouts and progress over time,<br>
+I want to see my completed workouts, progress over time, set goals and my personal best<br>
 So I feel encouraged to continue,<br>
 Because visible progress helps me stay consistent.
 
@@ -87,7 +87,7 @@ Because I have a busy schedule and do not want logging to take longer than neces
 When I return to an exercise I have done before,<br>
 I want to compare my current performance with my previous performance,<br>
 So I can see whether I am improving,<br>
-Because I often forget what weight or repetitions I managed last time.
+Because I often forget what weight I managed last time.
 
 ---
 
@@ -96,6 +96,6 @@ Because I often forget what weight or repetitions I managed last time.
 ## Story 10
 
 When I feel overwhelmed by fitness advice,<br>
-I want simple and clear workout guidance,<br>
+I want simple workout guidance,<br>
 So I know what action to take next,<br>
 Because too much information makes it harder for me to start and stay consistent.
