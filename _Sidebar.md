@@ -11,7 +11,7 @@
 
 ## Design
 
-- [Design Decisions (User-Centred)](Design-Decisions)
+- [Design Decisions (User-Centred)](Design-Decisions-(User-Centred))
 - [System Architecture](System-Architecture)
 - [Database Design](Database-Design)
 - [Class Diagram](Class-Diagram)
