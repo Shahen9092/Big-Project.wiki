@@ -204,5 +204,5 @@ The personas were used make decisions on the design for the fitness tracking sys
 | Personal Trainer | Needs to monitor progress efficiently | Progress tracking, summary statistics, and dashboard-style views |
 | Gym Beginner | Needs help understanding which exercises train each body part | Exercise search and filtering by body part |
 | University Student | Needs to log workouts quickly because of a busy schedule | Simple workout logging with sets, repetitions and weights |
-| Casual Fitness User | Needs simple guidance without being overwhelmed | Clear layout, simple wording, and easy-to-follow recommendations |
+| Casual Fitness User | Needs simple guidance without being overwhelmed | Clear layout, simple wording and recommendations |
 
