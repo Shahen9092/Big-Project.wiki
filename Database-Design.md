@@ -329,8 +329,8 @@ Possible improvements include:
 
 - Storing dates using a proper date type rather than text.
 - Storing password hashes instead of plain password values. (could not figure out)
-- Adding timestamps such as `created_at` and `updated_at`.
-- Adding more detailed friend features, such as friend activity feeds or shared workout progress.
+- Adding timestamps such as "created_at" and "updated_at".
+- Adding more detailed friend features (friend activity feeds or shared workout progress).
 
 These improvements would make the database more secure.
 
