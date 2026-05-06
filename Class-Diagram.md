@@ -150,7 +150,7 @@ This design helps ensure that users can register or log in and access previous w
 
 ---
 
-**Logging Workouts and Progress**
+# Logging Workouts and Progress
 
 This section focuses on the workout logging feature and how we decided to connect exercises with workouts and sets.
 
@@ -224,6 +224,132 @@ This section is for tracking the workouts.
 This design is behind a multidude of features such as: quick workout logging, storing multiple sets for one exercise, viewing workout history and checking progress over time
 
 This is important for users like Daniel, who needs fast logging. Also Alex, who needs visible progress to stay motivated.
+
+
+---
+
+# Templates, Goals and Friendships
+
+This diagram focuses on being able to structure workouts, goals and all present social features.
+
+```mermaid
+classDiagram
+
+    class TemplateRoutes {
+        +templateRoutes()
+    }
+
+    class GoalRoutes {
+        +goalRoutes()
+    }
+
+    class FriendRoutes {
+        +friendRoutes()
+    }
+
+    class TemplatePages
+    class GoalPages
+    class FriendsPage
+    class FriendProfilePage
+    class PersonalTrainerPage
+
+    class WorkoutTemplatesTable {
+        id
+        user_id
+        name
+        description
+    }
+
+    class WorkoutTemplateExercisesTable {
+        id
+        template_id
+        exercise_id
+    }
+
+    class GoalsTable {
+        id
+        user_id
+        title
+        goal_type
+        target_amount
+        unit
+        start_date
+        end_date
+        exercise_id
+    }
+
+    class FriendshipsTable {
+        id
+        requester_id
+        addressee_id
+        status
+    }
+
+    class UsersTable {
+        id
+        name
+        surname
+        username
+        email
+        password
+    }
+
+    class ExercisesTable {
+        id
+        name
+        category
+        default_unit
+        notes
+    }
+
+    TemplateRoutes --> WorkoutTemplatesTable
+    TemplateRoutes --> WorkoutTemplateExercisesTable
+    TemplateRoutes --> ExercisesTable
+    TemplateRoutes --> TemplatePages
+
+    GoalRoutes --> GoalsTable
+    GoalRoutes --> ExercisesTable
+    GoalRoutes --> GoalPages
+
+    FriendRoutes --> FriendshipsTable
+    FriendRoutes --> UsersTable
+    FriendRoutes --> FriendsPage
+    FriendRoutes --> FriendProfilePage
+    FriendRoutes --> PersonalTrainerPage
+
+    UsersTable "1" --> "*" WorkoutTemplatesTable
+    UsersTable "1" --> "*" GoalsTable
+    ExercisesTable "1" --> "*" GoalsTable
+    ExercisesTable "1" --> "*" WorkoutTemplateExercisesTable
+    WorkoutTemplatesTable "1" --> "*" WorkoutTemplateExercisesTable
+```
+
+
+These are the main components:
+
+**Workout Templates**
+
+- `WorkoutTemplatesTable` stores reusable workout templates created by users.
+- `WorkoutTemplateExercisesTable` links templates to exercises.
+- `TemplateRoutes` and `TemplatePages` handle the display.
+
+This allows users to save structured workouts instead of selecting exercises from scratch every time. This saves time which is beneficial for all personas but especially the busy university student Daniel.
+
+**Goals**
+
+- `GoalsTable` stores user fitness goals.
+- Goals can be linked to users and optionally to a specific exercise.
+- `GoalRoutes` and `GoalPages` handle all features and display.
+
+This supports users who want to track progress against specific targets. Once again good for Alex who struggles with motivation, having a goal fixes that.
+
+**Friendships**
+
+- `FriendshipsTable` stores user-to-user relationships.
+- `FriendRoutes` manages friend-related logic.
+- `FriendsPage`, `FriendProfilePage`, and `PersonalTrainerPage` are connected to social and profile features.
+
+This supports social motivation.
 
 
 
