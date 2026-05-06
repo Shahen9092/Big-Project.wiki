@@ -20,7 +20,7 @@ The system is organised into several main parts:
 
 ---
 
-# Diagram 1: Overall System Structure
+# Overall Structure of the System
 
 This diagram shows the main top-level structure of the application.
 
@@ -101,7 +101,7 @@ Due to its complexity, I broke down the class diagram into smaller parts:
 
 
 
-**Authentication and Logging In**
+# Authentication and Logging In
 
 This section focuses on login, registration, sessions and data stored for each individual user.
 
