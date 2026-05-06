@@ -1,4 +1,21 @@
-# Pilot Study – Planning & Consent-Gathering
+# Pilot Study
+
+The aim of the pilot study was to test whether users could:
+
+- Navigate the webapp clearly
+- Find exercises based on body part
+- Log workout activity efficiently
+- Understand progress and the graphed info
+- Complete tasks without confusion or excessive effort
+
+The pilot also helped to identify any issues that could affect accessibility, or user confidence. Participants were asked to complete four tasks on the web app. Each task having a realistic scenario, clear action, success criteria and job story that correlates to the task.
+
+During the pilot, I recorded:
+- Whether the task was completed successfully
+- How long the task took
+- Any confusion or hesitation
+- Any comments made by the participant
+
 
 ---
 
