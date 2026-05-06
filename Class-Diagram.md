@@ -353,3 +353,23 @@ This supports social motivation.
 
 
 
+---
+
+# Maintainability
+
+The class structure improves maintainability because responsibilities are separated clearly.
+
+- Routes handle application logic.
+- Pages handle rendering.
+- Session handling is kept separate.
+- Databases to store persistent data.
+
+This means changes can usually be made in one part of the system without affecting everything else. One of the largest hurdles we had as a team was integrating differnt people's code together, the way we structured it meant making certain changes would not affect the rest of the code and any new additions had an intuitive placement.
+
+For example:
+
+- Extending workout logging mainly affects `ActivityRoutes`, `ActivitiesTable` and `ActivitySetsTable`.
+- Extending templates mainly affects `TemplateRoutes`, `WorkoutTemplatesTable` and `WorkoutTemplateExercisesTable`.
+- Extending social features mainly affects `FriendRoutes` and `FriendshipsTable`.
+
+This makes the system easier to debug, test and scale if necessary. Overall, the design supports the main features of the system while keeping the project organised.
