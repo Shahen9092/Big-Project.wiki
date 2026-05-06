@@ -1,9 +1,8 @@
 # Class Diagram
 
-This page explains the main structural components of the fitness tracking system.  
+This page explains the components of the fitness tracking system using a class diagram.  
 Instead of showing one very large diagram, the system is broken down into smaller diagrams so that each part is easier to understand.
-
-These diagrams are simplified and focus on the most important parts of the code structure, including the application entry point, routes, pages, session handling, and the main database table classes.
+These diagrams are simplified and focus on the most important parts of the code structure, this includes: routes, pages, session handling and the main database table classes.
 
 ---
 
@@ -14,11 +13,10 @@ The system is organised into several main parts:
 - `AppKt` acts as the application entry point
 - `DatabaseFactory` handles database setup
 - `UserSession` stores session data for logged-in users
-- Route files handle requests and application logic
-- Page files render the user interface
+- Route files handle requests
+- Page files for the UI
 - Table classes represent the main persistent data in the database
 
-Breaking the diagrams into smaller sections makes it easier to explain how the system works without overwhelming the reader.
 
 ---
 
@@ -95,3 +93,9 @@ classDiagram
 
     TemplateRoutes --> TemplatePages
     TemplateRoutes --> UserSession
+
+
+Due to its complexity, I broke down the class diagram into smaller parts:
+
+
+
