@@ -95,7 +95,58 @@ classDiagram
     TemplateRoutes --> UserSession
 ```
 
+
+
 Due to its complexity, I broke down the class diagram into smaller parts:
+
+
+
+**Authentication and Logging In**
+
+This section focuses on login, registration, sessions and data stored for each individual user.
+
+```mermaid
+classDiagram
+
+    class AuthRoutes {
+        +authRoutes()
+    }
+
+    class UserSession {
+        +userId
+        +username
+    }
+
+    class UsersTable {
+        id
+        name
+        surname
+        username
+        email
+        password
+    }
+
+    class LoginPage
+    class RegisterPage
+    class HomePage
+
+    AuthRoutes --> UsersTable
+    AuthRoutes --> UserSession
+    AuthRoutes --> LoginPage
+    AuthRoutes --> RegisterPage
+    AuthRoutes --> HomePage
+```
+
+
+This part of the system handles authentication and user accounts.
+
+- `AuthRoutes` processes login and registration requests.
+- `UsersTable` stores user account information.
+- `UserSession` stores the logged-in user’s session data.
+- `LoginPage`, `RegisterPage`, and `HomePage` are the main pages involved in account access.
+
+This design helps ensure that users can log in and access their own workout data.
+
 
 
 
