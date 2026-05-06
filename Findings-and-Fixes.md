@@ -36,9 +36,6 @@ This issue had a high impact because accidental deletion is a common user mistak
 **Effort:** 2  
 **Priority:** 8  
 
----
-
-## Explanation
 
 When a task was deleted, the system immediately removed it with no way to recover it. This meant that if a user accidentally deleted the wrong task, they had to manually retype the task again.
 
@@ -46,9 +43,41 @@ This was frustrating for users and made the system slower to use. It was especia
 
 Adding an undo delete button improves the system because it gives users a way to recover from mistakes. This makes the interface more forgiving, accessible, and easier to use.
 
+
+
 ---
 
-## Original Issue
+## Fix 2: Improve Button Contrast
 
-Before the fix, deleting a task removed it straight away.
+**Finding:**  
+Delete button and search area were difficult to read or identify.
+
+**Linked Findings:**  
+Delete button difficult to read.  
+Search task difficult to read.
+
+**Source:**  
+Participant 1 notes and metrics table.
+
+**Evidence:**  
+Participant 1 asked, “Does that say delete?”, showing that the delete button was not clear enough. Participants also took longer than expected on the search task, with a mean completion time of 14.1 seconds compared to the target time of 10-12 seconds. This suggests that important interface elements were not visually clear enough.
+
+**Relevant WCAG:**  
+1.4.3 Contrast Minimum Level AA  
+1.4.4 Resize Text Level AA
+
+**Impact:**  
+This issue had a high impact because users need to clearly see buttons, labels, and search features to complete tasks efficiently. If buttons are difficult to read, users may hesitate, make mistakes, or take longer to complete basic actions.
+
+**Inclusion:** 5  
+**Effort:** 2  
+**Priority:** 8  
+
+
+During the pilot study, some interface elements were not clear enough for users. The delete button was difficult to read, and the search feature was not immediately obvious. This made the system slower to use and caused hesitation during tasks.
+
+This issue affects usability because users should not have to spend extra time working out what a button says or where a search feature is located. It also affects accessibility because low contrast or unclear labels can make the system harder to use for people with visual difficulties or users relying on quick scanning.
+
+Improving contrast and making the search field more visible helps users understand the interface faster. It also reduces the chance of users clicking the wrong button or missing important features.
+
 
