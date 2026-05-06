@@ -105,7 +105,7 @@ This table is needed so users can track what exercises they completed and when t
 
 ## activity_sets
 
-The `activity_sets` table stores the individual sets linked to a logged activity.
+The `activity_sets` table stores the sets linked to a logged activity.
 
 | Field | Purpose |
 |---|---|
@@ -234,13 +234,14 @@ The database uses foreign keys to connect related data.
 
 # Normalisation
 
-The database is designed using normalisation principles to reduce duplication.
+All databases normalised in orde to remove any redundancy
 
-For example, exercises are stored once in the `exercises` table instead of being repeated every time a user logs a workout. Logged activities then reference the exercise using `exercise_id`.
+For example, exercises are stored once in the `exercises` table instead of being repeated every time a user logs a workout.
 
-This makes the database more maintainable because if an exercise name or category needs to be changed, it only needs to be updated in one place.
+We also have linking tables (3rd normal form)
 
-Another example is `activity_sets`. Instead of storing set 1, set 2, and set 3 as separate columns in `logged_activities`, sets are stored in their own table. This means a user can log any number of sets without changing the database structure.
+This makes the database easier to manage because if an exercise name or category needs to be changed, it only needs to be updated in one place.
+
 
 ---
 
@@ -249,8 +250,6 @@ Another example is `activity_sets`. Instead of storing set 1, set 2, and set 3 a
 The main many-to-many relationship in the database is between workout templates and exercises.
 
 A workout template can contain many exercises, and the same exercise can appear in many workout templates. This is handled using the `workout_template_exercises` table.
-
-This is better than storing exercise names directly inside the template because it avoids duplicated data and makes the system easier to extend.
 
 ---
 
@@ -285,27 +284,23 @@ The database design has several strengths:
 
 ---
 
-# Limitations and Future Improvements
-
-Although the database supports the main system features, there are areas that could be improved in the future.
+# Improvements
 
 Possible improvements include:
 
 - Storing dates using a proper date type rather than text.
-- Storing password hashes instead of plain password values.
-- Adding more fields to `activity_sets`, such as separate `reps` and `weight` fields.
+- Storing password hashes instead of plain password values. (could not figure out)
 - Adding timestamps such as `created_at` and `updated_at`.
-- Adding status values for goals, such as active, completed, or cancelled.
 - Adding more detailed friend features, such as friend activity feeds or shared workout progress.
 
-These improvements would make the database stronger, more secure, and more suitable for a larger production system.
+These improvements would make the database more secure.
 
 ---
 
 # Summary
 
-The database was designed to support the main requirements of the fitness tracking system while keeping the structure organised and flexible.
+The database was designed to support the main requirements of the fitness tracking system and ensuring it remains flexible.
 
-The main design choice was to separate users, exercises, logged activities, sets, templates, goals, and friendships into different tables. This reduces duplication, improves maintainability, and makes it easier to add new features in the future.
+The main design choice was to reduces duplication and makes it easier to add new features in the future.
 
-Overall, the database supports the key user needs from the personas and job stories, including workout logging, exercise search, progress tracking, structured workout planning, and social motivation.
+Overall, the database supports the user needs from the personas and job stories. This includes workout logging, exercise search, progress tracking, structured workout planning and motivation.
