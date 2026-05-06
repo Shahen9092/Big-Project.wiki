@@ -1,89 +1,97 @@
-## Class Diagram
+# Class Diagram
+
+This page explains the main structural components of the fitness tracking system.  
+Instead of showing one very large diagram, the system is broken down into smaller diagrams so that each part is easier to understand.
+
+These diagrams are simplified and focus on the most important parts of the code structure, including the application entry point, routes, pages, session handling, and the main database table classes.
+
+---
+
+# Overview
+
+The system is organised into several main parts:
+
+- `AppKt` acts as the application entry point
+- `DatabaseFactory` handles database setup
+- `UserSession` stores session data for logged-in users
+- Route files handle requests and application logic
+- Page files render the user interface
+- Table classes represent the main persistent data in the database
+
+Breaking the diagrams into smaller sections makes it easier to explain how the system works without overwhelming the reader.
+
+---
+
+# Diagram 1: Overall System Structure
+
+This diagram shows the main top-level structure of the application.
 
 ```mermaid
 classDiagram
-    class UsersTable {
-        id
-        name
-        surname
-        username
-        email
-        password
+
+    class AppKt {
+        +module()
     }
 
-    class ExercisesTable {
-        id
-        name
-        category
-        default_unit
-        notes
+    class DatabaseFactory {
+        +init()
     }
 
-    class ActivitiesTable {
-        id
-        user_id
-        exercise_id
-        date
-        notes
+    class UserSession {
+        +userId
+        +username
     }
 
-    class ActivitySetsTable {
-        id
-        activity_id
-        set_number
-        amount
+    class ActivityRoutes {
+        +activityRoutes()
     }
 
-    class GoalsTable {
-        id
-        user_id
-        title
-        goal_type
-        target_amount
-        unit
-        start_date
-        end_date
-        exercise_id
+    class AuthRoutes {
+        +authRoutes()
     }
 
-    class FriendshipsTable {
-        id
-        requester_id
-        addressee_id
-        status
+    class FriendRoutes {
+        +friendRoutes()
     }
 
-    class WorkoutTemplatesTable {
-        id
-        user_id
-        name
-        description
+    class GoalRoutes {
+        +goalRoutes()
     }
 
-    class WorkoutTemplateExercisesTable {
-        id
-        template_id
-        exercise_id
+    class TemplateRoutes {
+        +templateRoutes()
     }
 
-    UsersTable "1" --> "*" ActivitiesTable
-    UsersTable "1" --> "*" GoalsTable
-    UsersTable "1" --> "*" WorkoutTemplatesTable
-    UsersTable "1" --> "*" FriendshipsTable
+    class ActivityPages
+    class GoalPages
+    class FriendsPage
+    class TemplatePages
+    class ProgressPage
+    class LoginPage
+    class RegisterPage
+    class HomePage
 
-    ExercisesTable "1" --> "*" ActivitiesTable
-    ExercisesTable "1" --> "*" GoalsTable
-    ExercisesTable "1" --> "*" WorkoutTemplateExercisesTable
+    AppKt --> DatabaseFactory
+    AppKt --> ActivityRoutes
+    AppKt --> AuthRoutes
+    AppKt --> FriendRoutes
+    AppKt --> GoalRoutes
+    AppKt --> TemplateRoutes
 
-    ActivitiesTable "1" --> "*" ActivitySetsTable
+    AuthRoutes --> LoginPage
+    AuthRoutes --> RegisterPage
+    AuthRoutes --> HomePage
+    AuthRoutes --> UserSession
 
-    WorkoutTemplatesTable "1" --> "*" WorkoutTemplateExercisesTable
-```
+    ActivityRoutes --> ActivityPages
+    ActivityRoutes --> ProgressPage
+    ActivityRoutes --> UserSession
 
-Figure 3: Class diagram showing the main table objects and relationships in the system.
+    GoalRoutes --> GoalPages
+    GoalRoutes --> UserSession
 
-The friendships table links two users through requester_id and addressee_id fields.
+    FriendRoutes --> FriendsPage
+    FriendRoutes --> UserSession
 
-The class diagram reflects the main database table objects used in the Kotlin codebase. It shows how users are connected to activities, goals, friendships, and workout templates. Activities are linked to exercises and can contain multiple activity sets, which supports detailed workout tracking. Workout templates are connected to exercises through a linking table, allowing reusable training plans.
-
-This design mirrors the structure of the database and supports modularity, reusability, and scalability.
+    TemplateRoutes --> TemplatePages
+    TemplateRoutes --> UserSession
