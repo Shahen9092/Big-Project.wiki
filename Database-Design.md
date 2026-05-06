@@ -62,7 +62,7 @@ The `exercises` table stores the exercise library used by the system. We used an
 | `id` | Unique identifier for each exercise |
 | `name` | Name of the exercise |
 | `category` | Body part or exercise category |
-| `default_unit` | Default measurement unit, such as kg, reps, or minutes |
+| `default_unit` | Default measurement unit (kg, minutes) |
 | `notes` | Extra information about the exercise |
 
 This table allows the system to store exercises separately from logged workouts. This means users can search and reuse exercises without creating duplicate exercise records each time.
@@ -232,9 +232,63 @@ The database uses foreign keys to connect related data.
 
 ---
 
+# Diagram 1: Workout Logging Relationship
+
+This diagram shows how users log exercises and how each logged activity can contain multiple sets.
+
+<img width="1266" height="716" alt="image1" src="https://github.com/user-attachments/assets/b8ba390c-4425-413e-84de-461708bc4497" />
+
+
+
+
+---
+
+# Diagram 2: Exercise Search and Categories
+
+This diagram shows how exercises are stored separately from user activity.
+
+
+<img width="947" height="707" alt="image2" src="https://github.com/user-attachments/assets/8141e62e-9f09-4742-9aaf-f55b84ad253c" />
+
+
+
+
+---
+
+# Diagram 3: Workout Templates Relationship
+
+This diagram shows how users can create workout templates and connect them to exercises.
+
+<img width="1087" height="591" alt="image3" src="https://github.com/user-attachments/assets/2989d9de-b3f4-4a92-b075-87cfc00b86a3" />
+
+
+
+---
+
+# Diagram 4: Goals Relationship
+
+This diagram shows how goals are linked to users and optionally linked to exercises.
+
+<img width="878" height="682" alt="image4" src="https://github.com/user-attachments/assets/a8b28b29-7e11-405c-a713-384768080e43" />
+
+
+
+
+---
+
+# Diagram 5: Friendships Relationship
+
+This diagram shows how users can connect with other users.
+
+<img width="732" height="382" alt="image5" src="https://github.com/user-attachments/assets/97d5332e-19b7-435a-9098-42b066de0b5f" />
+
+
+
+---
+
 # Normalisation
 
-All databases normalised in orde to remove any redundancy
+All databases normalised in order to remove any redundancy
 
 For example, exercises are stored once in the `exercises` table instead of being repeated every time a user logs a workout.
 
@@ -266,21 +320,6 @@ The database design supports the user needs identified in the personas and job s
 | Users need to view progress | Logged activities and goals can be used to track improvement |
 | Users need structured workouts | `workout_templates` and `workout_template_exercises` support reusable plans |
 | Users need motivation | `goals` and `friendships` support progress and social motivation |
-
----
-
-# Design Strengths
-
-The database design has several strengths:
-
-- Data is separated into clear tables.
-- Exercises are reusable instead of duplicated.
-- Users can have multiple logged activities.
-- Each activity can have multiple sets.
-- Workout templates can contain multiple exercises.
-- Goals can be linked to users and exercises.
-- Friendships can connect users for social features.
-- The structure can be extended without major redesign.
 
 ---
 
