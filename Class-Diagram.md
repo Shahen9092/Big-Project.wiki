@@ -212,17 +212,18 @@ classDiagram
 ```
 
 
-This section supports the core fitness tracking functionality.
+This section is for tracking the workouts.
 
 - `ActivitiesTable` stores each logged workout activity.
-- `ActivitySetsTable` stores the individual sets linked to each activity.
+- `ActivitySetsTable` stores the sets for each activity.
 - `ExercisesTable` stores exercise information.
 - `UsersTable` links activities to the correct user.
-- `ActivityRoutes` handles the logic for logging, viewing, and managing activity data.
-- `ActivityPages`, `ProgressPage`, `DashboardPage`, and `CalendarPage` display activity-related information.
+- `ActivityRoutes` handles the logic for logging and viewing.
+- `ActivityPages`, `ProgressPage`, `DashboardPage` and `CalendarPage` display activity-related information.
 
-This design iw behind a multidude of features such as: quick workout logging, storing multiple sets for one exercise, viewing workout history and checking progress over time
+This design is behind a multidude of features such as: quick workout logging, storing multiple sets for one exercise, viewing workout history and checking progress over time
 
 This is important for users like Daniel, who needs fast logging. Also Alex, who needs visible progress to stay motivated.
+
 
 
