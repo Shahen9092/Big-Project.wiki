@@ -93,7 +93,7 @@ classDiagram
 
     TemplateRoutes --> TemplatePages
     TemplateRoutes --> UserSession
-
+```
 
 Due to its complexity, I broke down the class diagram into smaller parts:
 
