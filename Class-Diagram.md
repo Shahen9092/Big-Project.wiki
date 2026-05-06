@@ -138,15 +138,91 @@ classDiagram
 ```
 
 
-This part of the system handles authentication and user accounts.
+This part of the system handles the user accounts.
 
-- `AuthRoutes` processes login and registration requests.
-- `UsersTable` stores user account information.
+- `AuthRoutes` is for the login and registration requests.
+- `UsersTable` stores user account information (username, email and password).
 - `UserSession` stores the logged-in user’s session data.
-- `LoginPage`, `RegisterPage`, and `HomePage` are the main pages involved in account access.
+- `LoginPage`, `RegisterPage`, and `HomePage` are the the pages for accessing your account.
 
-This design helps ensure that users can log in and access their own workout data.
+This design helps ensure that users can register or log in and access previous workout data.
 
 
+---
+
+**Logging Workouts and Progress**
+
+This section focuses on the workout logging feature and how we decided to connect exercises with workouts and sets.
+
+```mermaid
+classDiagram
+
+    class ActivityRoutes {
+        +activityRoutes()
+    }
+
+    class ActivityPages
+    class ProgressPage
+    class DashboardPage
+    class CalendarPage
+
+    class ActivitiesTable {
+        id
+        user_id
+        exercise_id
+        date
+        notes
+    }
+
+    class ActivitySetsTable {
+        id
+        activity_id
+        set_number
+        amount
+    }
+
+    class ExercisesTable {
+        id
+        name
+        category
+        default_unit
+        notes
+    }
+
+    class UsersTable {
+        id
+        name
+        surname
+        username
+        email
+        password
+    }
+
+    ActivityRoutes --> ActivitiesTable
+    ActivityRoutes --> ActivitySetsTable
+    ActivityRoutes --> ExercisesTable
+    ActivityRoutes --> ActivityPages
+    ActivityRoutes --> ProgressPage
+    ActivityRoutes --> DashboardPage
+    ActivityRoutes --> CalendarPage
+
+    UsersTable "1" --> "*" ActivitiesTable
+    ExercisesTable "1" --> "*" ActivitiesTable
+    ActivitiesTable "1" --> "*" ActivitySetsTable
+```
+
+
+This section supports the core fitness tracking functionality.
+
+- `ActivitiesTable` stores each logged workout activity.
+- `ActivitySetsTable` stores the individual sets linked to each activity.
+- `ExercisesTable` stores exercise information.
+- `UsersTable` links activities to the correct user.
+- `ActivityRoutes` handles the logic for logging, viewing, and managing activity data.
+- `ActivityPages`, `ProgressPage`, `DashboardPage`, and `CalendarPage` display activity-related information.
+
+This design iw behind a multidude of features such as: quick workout logging, storing multiple sets for one exercise, viewing workout history and checking progress over time
+
+This is important for users like Daniel, who needs fast logging. Also Alex, who needs visible progress to stay motivated.
 
 
