@@ -12,6 +12,7 @@
 ## Design
 
 - [Design Decisions](Design-Decisions)
+- [User Interface and UX](User-Interface-and-UX)
 - [System Architecture](System-Architecture)
 - [Database Design](Database-Design)
 - [Class Diagram](Class-Diagram)
