@@ -115,9 +115,8 @@ Based on the axe DevTools results, several UI and UX improvements were made.
 
 ## Before
 
-Insert screenshot of login page before axe improvements here:
+<img width="1897" height="680" alt="loginbefore" src="https://github.com/user-attachments/assets/d7b08f37-8c07-41f4-aebb-63bf0d402a9c" />
 
-![Login Page Before](INSERT-LOGIN-BEFORE-IMAGE-HERE)
 
 Before the change, the login page had accessibility issues such as missing page language and form labels that were not properly connected to the input fields. The logo image also needed meaningful alternative text.
 
@@ -130,9 +129,7 @@ Example before issues:
 
 ## After
 
-Insert screenshot of login page after axe improvements here:
-
-![Login Page After](INSERT-LOGIN-AFTER-IMAGE-HERE)
+<img width="1917" height="655" alt="loginAfter" src="https://github.com/user-attachments/assets/20eafb3f-45b8-4b33-8814-0aaecf946d9b" />
 
 After the change, the login page was improved by adding page language, proper form labels, clearer error handling, and better accessible names.
 
@@ -145,17 +142,15 @@ The login form became easier to understand and more accessible because each inpu
 
 ## Before
 
-Insert screenshot of register page before axe improvements here:
+<img width="1918" height="812" alt="registerbefore" src="https://github.com/user-attachments/assets/e5fd18d3-7e7a-4705-a99b-a6820c4001e3" />
 
-![Register Page Before](INSERT-REGISTER-BEFORE-IMAGE-HERE)
 
 Before the change, the registration page had similar form accessibility issues. Some inputs were not clearly connected to labels, which could make the form harder to understand for users using assistive technology.
 
 ## After
 
-Insert screenshot of register page after axe improvements here:
+<img width="1893" height="742" alt="registerAfter" src="https://github.com/user-attachments/assets/9e1a25b9-5dfb-4052-997b-ca2e68efbe0f" />
 
-![Register Page After](INSERT-REGISTER-AFTER-IMAGE-HERE)
 
 After the change, the registration form was improved with clearer labels and better structure.
 
@@ -168,9 +163,7 @@ The register page became easier to complete because each form field was clearer 
 
 ## Before
 
-Insert screenshot of exercise search before improvement here:
-
-![Exercise Search Before](INSERT-SEARCH-BEFORE-IMAGE-HERE)
+<img width="1918" height="858" alt="activitybefore" src="https://github.com/user-attachments/assets/e24ced70-0861-450b-ac8d-7b9bd0188495" />
 
 Before the change, the search field and category dropdown were visible but not properly connected to their labels. This meant the page was understandable visually, but not as strong from an accessibility perspective.
 
@@ -183,9 +176,8 @@ Example before issues:
 
 ## After
 
-Insert screenshot of exercise search after improvement here:
+<img width="1908" height="722" alt="activityAfter" src="https://github.com/user-attachments/assets/e1d374e0-b1e0-4b61-9f59-4ed188b60acd" />
 
-![Exercise Search After](INSERT-SEARCH-AFTER-IMAGE-HERE)
 
 After the change, the search field and category dropdown were given proper labels using matching `for` and `id` values. Decorative icons were also hidden from assistive technologies.
 
@@ -198,9 +190,7 @@ This supports the Gym Beginner persona because users can find exercises by name 
 
 ## Before
 
-Insert screenshot of log activity form before improvement here:
-
-![Log Activity Before](INSERT-LOG-ACTIVITY-BEFORE-IMAGE-HERE)
+<img width="1893" height="727" alt="dashboardBefore" src="https://github.com/user-attachments/assets/4ebcdf1a-18ab-4108-8f34-2ab10ab3dad0" />
 
 Before the change, form labels such as Date, Set 1, and Notes were visible but not properly connected to the input fields. This made the form weaker for accessibility, even though it was visually readable.
 
@@ -213,68 +203,15 @@ Example before issues:
 
 ## After
 
-Insert screenshot of log activity form after improvement here:
-
-![Log Activity After](INSERT-LOG-ACTIVITY-AFTER-IMAGE-HERE)
+<img width="1897" height="753" alt="dashboardAfter" src="https://github.com/user-attachments/assets/e7ae2c63-25ea-489d-9c42-ee11d08f4350" />
 
 After the change, each form input was given an `id`, and labels were connected using `for`. The JavaScript for adding new sets was also improved so new inputs could be labelled correctly.
 
 **Improvement:**  
 The form became easier to understand and more accessible. This supports Daniel because quick logging depends on the form being clear and easy to complete.
 
----
-
-# Before and After: Button Contrast
-
-## Before
-
-Insert screenshot of button before contrast improvement here:
-
-![Button Contrast Before](INSERT-BUTTON-BEFORE-IMAGE-HERE)
-
-Before the change, some buttons were harder to read because the text and background colours did not stand out enough. This could cause hesitation because users had to spend longer identifying the correct action.
-
-## After
-
-Insert screenshot of button after contrast improvement here:
-
-![Button Contrast After](INSERT-BUTTON-AFTER-IMAGE-HERE)
-
-After the change, button text and button background were made clearer. This made key actions easier to identify and reduced the chance of users pressing the wrong control.
-
-**Improvement:**  
-The interface became easier to scan, and important buttons became more obvious.
 
 ---
-
-# Before and After: Activity Controls
-
-## Before
-
-Insert screenshot of activities page before improvement here:
-
-![Activity Controls Before](INSERT-ACTIVITY-CONTROLS-BEFORE-IMAGE-HERE)
-
-Before the change, some controls used short labels or symbols, such as month arrows. These were visually understandable but less descriptive for users who need clearer accessible names.
-
-## After
-
-Insert screenshot of activities page after improvement here:
-
-![Activity Controls After](INSERT-ACTIVITY-CONTROLS-AFTER-IMAGE-HERE)
-
-After the change, controls were made clearer using more descriptive labels or accessible names.
-
-**Improvement:**  
-Users can better understand the purpose of controls without needing to guess from visual context alone.
-
----
-
-# After axe DevTools Improvements
-
-Insert screenshot of axe DevTools results after improvements here:
-
-![axe DevTools After Results](INSERT-AFTER-AXE-SCREENSHOT-HERE)
 
 ## After Results Summary
 
