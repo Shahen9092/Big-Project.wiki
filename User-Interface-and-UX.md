@@ -191,6 +191,7 @@ These issues were important because the exercise search page is a key part of th
 | Button contrast | Button text was difficult to read | Improved text/background contrast | Button is easier to read |
 
 This improvement made the exercise search page clearer and more accessible. The category filter and search input are important because users need to find exercises quickly, especially if they do not know which exercises train a specific body part.
+
 ---
 
 # Before and After: Dashboard
@@ -199,14 +200,23 @@ This improvement made the exercise search page clearer and more accessible. The 
 
 <img width="1893" height="727" alt="dashboardBefore" src="https://github.com/user-attachments/assets/4ebcdf1a-18ab-4108-8f34-2ab10ab3dad0" />
 
-Before the change, form labels such as Date, Set 1, and Notes were visible but not properly connected to the input fields. This made the form weaker for accessibility, even though it was visually readable.
+| Issue Found | What It Means | Why It Was a Problem |
+|---|---|---|
+| Buttons must have discernible text | A button did not have readable text or an accessible name | Users using assistive technology may not know what the button does |
+| Elements must meet minimum colour contrast ratio thresholds | Some text and background colours did not contrast enough | Users may struggle to read the button or interface element clearly |
+| `<html>` element must have a `lang` attribute | The page did not declare its language | Screen readers and browsers may not correctly interpret the page language |
+| Images must have alternative text | The logo image did not have suitable `alt` text | Screen reader users would not know what the image represented |
 
-Example before issues:
+The axe DevTools scan showed the following problems:
 
-- Date input had no connected label.
-- Set amount input had no connected label.
-- Notes input had no connected label.
-- Dynamically added set inputs did not create proper linked labels.
+- The page had **4 total issues**.
+- One button did not have discernible text.
+- One element did not meet the minimum colour contrast threshold.
+- The page did not include a language attribute.
+- The logo image needed alternative text.
+
+These issues were important because the dashboard is the main navigation hub of the system. Users rely on this page to access the main features, including logging activity, viewing activities, checking progress, managing goals, viewing friends, and using templates. If the dashboard has unclear buttons or accessibility issues, it affects the whole system.
+
 
 ## After
 
@@ -222,18 +232,31 @@ The form became easier to understand and more accessible. This supports Daniel b
 
 ## After Results Summary
 
-| Page Tested | Issue Before | Change Made | Result After |
+| Area Tested | Before | After | Improvement |
 |---|---|---|---|
-| Login Page | Missing language and unconnected form labels | Added `lang="en"` and connected labels to inputs | Login form became clearer and more accessible |
-| Register Page | Registration inputs needed clearer labels | Added/improved labels and input IDs | Register form became easier to complete |
-| Exercise Search Page | Search and category fields were not properly labelled | Added `for` and `id` links for form controls | Search form became more accessible |
-| Log Activity Page | Date, set, and notes inputs needed connected labels | Added connected labels and improved dynamic set labelling | Logging form became clearer |
-| Activities Page | Some controls were short or unclear | Added clearer button/link descriptions | Controls became easier to understand |
-| General Interface | Low contrast or unclear button controls | Improved button styling and accessible names | Interface became easier to read and navigate |
+| Page language | Page did not declare a language | Added `lang="en"` | Page language can now be identified correctly |
+| Logo image | Image did not have suitable alternative text | Added descriptive alt text | Logo is understandable to screen reader users |
+| Button text | A button did not have discernible text | Added visible text or removed the empty button | Button purpose is clearer |
+| Button contrast | Button text was difficult to read | Improved text/background contrast | Button is easier to read |
+| Dashboard navigation | Action links were visually clear but could be more descriptive | Added clearer accessible labels | Main dashboard actions are easier to understand |
+
+
+This improvement made the dashboard clearer and more accessible. The dashboard is one of the most important pages because it acts as the central hub for the whole webapp.
+
+This links directly to the **University Student** persona because Daniel needs quick navigation and does not want to waste time finding features. It also supports the **Casual Fitness User** persona because Maya needs a simple and clear layout that does not feel overwhelming.
+
+The dashboard also links to several job stories:
+
+- **Story 7:** users want to see progress and stay motivated
+- **Story 8:** users want to log workouts quickly
+- **Story 9:** users want to compare current and previous performance
+- **Story 10:** users want simple guidance without confusion
+
+Overall, the axe DevTools results helped identify issues that were not obvious from only looking at the page. Fixing these issues made the dashboard easier to understand, easier to navigate, and more suitable for a wider range of users.
 
 ---
 
-# Before and After Comparison
+# General Fixes (before and after)
 
 | Area Tested | Before | After | Improvement |
 |---|---|---|---|
