@@ -37,7 +37,6 @@ The job stories helped identify what users needed to achieve in the system.
 The system was tested using axe DevTools. This browser extension was used to scan pages for interface issues.
 
 The main types of issues checked were:
-
 - missing page language
 - images missing alternative text
 - form inputs without properly connected labels
@@ -87,19 +86,14 @@ Below you will find the pages that were the most critical and meant needed the m
 The axe DevTools scan helped identify areas where the interface could be improved.
 
 The main issues were:
-
 - Some buttons did not have clear accessible names.
 - Some button styling had poor contrast.
 - Some links, such as arrows or short actions, needed clearer descriptions.
 - Some error or status messages needed clearer roles so users could notice them.
 
-These issues were important because they could make the system harder to use, especially for users relying on assistive technology, keyboard navigation, or clear visual cues.
-
 ---
 
 # Improvements Made After axe DevTools Testing
-
-Based on the axe DevTools results, several UI and UX improvements were made.
 
 | Issue Found | Improvement Made | Reason |
 |---|---|---|
@@ -108,6 +102,8 @@ Based on the axe DevTools results, several UI and UX improvements were made.
 | Low contrast button styling | Improved button colours and contrast | Important actions should be easy to read |
 | Search area was not clear enough | Improved search labels and input structure | Gym beginners need to find exercises quickly |
 | Error/status messages unclear | Added clearer feedback such as `role="alert"` where needed | Helps users notice important feedback |
+
+Below you will find specific problems for specific pages
 
 ---
 
@@ -121,7 +117,6 @@ Based on the axe DevTools results, several UI and UX improvements were made.
 Before the change, the login page had accessibility issues such as missing page language and form labels that were not properly connected to the input fields. The logo image also needed meaningful alternative text.
 
 Example before issues:
-
 - `<html>` did not include `lang="en"`.
 - Login form labels were visible but not linked to inputs using `for` and `id`.
 - Error messages were shown visually but were not announced clearly.
@@ -208,25 +203,22 @@ This improvement made the exercise search page clearer and more accessible. The 
 | Images must have alternative text | The logo image did not have suitable `alt` text | Screen reader users would not know what the image represented |
 
 The axe DevTools scan showed the following problems:
-
 - The page had **4 total issues**.
 - One button did not have discernible text.
 - One element did not meet the minimum colour contrast threshold.
 - The page did not include a language attribute.
 - The logo image needed alternative text.
 
-These issues were important because the dashboard is the main navigation hub of the system. Users rely on this page to access the main features, including logging activity, viewing activities, checking progress, managing goals, viewing friends, and using templates. If the dashboard has unclear buttons or accessibility issues, it affects the whole system.
+These issues were important because the dashboard is the main hub of the system. Users rely on this page to access the main features, including logging activity, viewing activities, checking progress, managing goals, viewing friends and using templates. If the dashboard has unclear buttons or accessibility issues, it affects the whole system, making it difficult for our personas, especially the ones less tech-confident.
 
 
 ## After
 
 <img width="1897" height="753" alt="dashboardAfter" src="https://github.com/user-attachments/assets/e7ae2c63-25ea-489d-9c42-ee11d08f4350" />
 
-After the change, each form input was given an `id`, and labels were connected using `for`. The JavaScript for adding new sets was also improved so new inputs could be labelled correctly.
 
 **Improvement:**  
 The form became easier to understand and more accessible. This supports Daniel because quick logging depends on the form being clear and easy to complete.
-
 
 ---
 
@@ -246,28 +238,12 @@ This improvement made the dashboard clearer and more accessible. The dashboard i
 This links directly to the **University Student** persona because Daniel needs quick navigation and does not want to waste time finding features. It also supports the **Casual Fitness User** persona because Maya needs a simple and clear layout that does not feel overwhelming.
 
 The dashboard also links to several job stories:
-
 - **Story 7:** users want to see progress and stay motivated
 - **Story 8:** users want to log workouts quickly
 - **Story 9:** users want to compare current and previous performance
 - **Story 10:** users want simple guidance without confusion
 
-Overall, the axe DevTools results helped identify issues that were not obvious from only looking at the page. Fixing these issues made the dashboard easier to understand, easier to navigate, and more suitable for a wider range of users.
-
----
-
-# General Fixes (before and after)
-
-| Area Tested | Before | After | Improvement |
-|---|---|---|---|
-| Page language | Pages used `<html>` with no language attribute | Added `lang="en"` | Page language can be identified correctly |
-| Image accessibility | Logo image did not always have useful alternative text | Added `alt="Fitness Tracker Logo"` | Image has accessible text |
-| Form labels | Some labels were not connected to inputs | Added `for` and `id` attributes | Users can understand form fields more easily |
-| Button readability | Some buttons were harder to read | Buttons were clearer and easier to identify | Users can recognise actions faster |
-| Button names | Some buttons/controls were unclear out of context | Added clearer text or accessible labels | Button purpose is clearer |
-| Search visibility | Search controls were less obvious | Search input and category filter were labelled clearly | Users can find exercises more easily |
-| Page structure | Some pages were harder to scan | Layout, headings, and controls were improved | Users can move through pages more confidently |
-| Accessibility issues | axe DevTools identified issues | Fixes were applied and re-tested | The interface became more accessible |
+Overall, the axe DevTools results helped identify issues that were not obvious from only looking at the page. Fixing these issues made the dashboard easier to understand and more suitable for a wider range of users.
 
 ---
 
