@@ -165,28 +165,35 @@ The register page became easier to complete because each form field was clearer 
 
 <img width="1918" height="858" alt="activitybefore" src="https://github.com/user-attachments/assets/e24ced70-0861-450b-ac8d-7b9bd0188495" />
 
-Before the change, the search field and category dropdown were visible but not properly connected to their labels. This meant the page was understandable visually, but not as strong from an accessibility perspective.
+The axe DevTools scan showed the following problems:
+- The page had 5 total issues.
+- The category dropdown needed an accessible name.
+- The logo image needed alternative text.
+- The page needed a language attribute.
+- A button needed discernible text.
+- One element had poor colour contrast.
 
-Example before issues:
+These issues were important because the exercise search page is a key part of the system. The Gym Beginner persona relies on this page to search for exercises and filter by body part. If the search form or category dropdown is not accessible, the feature becomes harder to use.
 
-- Search input did not have a connected label.
-- Category dropdown did not have a connected label.
-- Search icon was not marked as decorative.
-- Some action links needed clearer descriptions.
 
 ## After
 
 <img width="1908" height="722" alt="activityAfter" src="https://github.com/user-attachments/assets/e1d374e0-b1e0-4b61-9f59-4ed188b60acd" />
 
 
-After the change, the search field and category dropdown were given proper labels using matching `for` and `id` values. Decorative icons were also hidden from assistive technologies.
+| Area Tested | Before | After | Improvement |
+|---|---|---|---|
+| Page language | Page did not declare a language | Added `lang="en"` | Page language can now be identified correctly |
+| Logo image | Image did not have suitable alternative text | Added descriptive alt text | Logo is understandable to screen reader users |
+| Category dropdown | Select element had no accessible name | Added connected label and input ID | Dropdown purpose is clearer |
+| Search input | Label was not fully connected | Added connected label and input ID | Search field is easier to understand |
+| Button text | Button did not have discernible text | Added visible text or accessible name | Button purpose is clearer |
+| Button contrast | Button text was difficult to read | Improved text/background contrast | Button is easier to read |
 
-**Improvement:**  
-This supports the Gym Beginner persona because users can find exercises by name or body part more easily. It also makes the form more accessible because the purpose of each input is clearer.
-
+This improvement made the exercise search page clearer and more accessible. The category filter and search input are important because users need to find exercises quickly, especially if they do not know which exercises train a specific body part.
 ---
 
-# Before and After: Log Activity Form
+# Before and After: Dashboard
 
 ## Before
 
