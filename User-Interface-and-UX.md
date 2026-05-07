@@ -30,13 +30,11 @@ The job stories helped identify what users needed to achieve in the system.
 | Story 9 | User wants to compare current and previous performance | Activity history/progress page |
 | Story 10 | User wants simple guidance | Clear wording and simple layout |
 
-This shows that the interface was designed from user needs rather than only technical features.
-
 ---
 
-# Accessibility and UX Testing Tool
+# UX Testing Tool
 
-The system was tested using **axe DevTools**. This browser extension was used to scan pages for accessibility and interface issues.
+The system was tested using axe DevTools. This browser extension was used to scan pages for interface issues.
 
 The main types of issues checked were:
 
@@ -67,13 +65,9 @@ The following pages were checked:
 - Friends page
 - Workout templates page
 
+Below you will find the pages that were the most critical and meant needed the most changes.
+
 ---
-
-# Before axe DevTools Improvements
-
-Insert screenshot of axe DevTools results before improvements here:
-
-![axe DevTools Before Results](INSERT-BEFORE-AXE-SCREENSHOT-HERE)
 
 ## Before Results Summary
 
@@ -94,9 +88,6 @@ The axe DevTools scan helped identify areas where the interface could be improve
 
 The main issues were:
 
-- The `<html>` element did not include `lang="en"`.
-- Some images did not have alternative text.
-- Some form labels were visible but not properly connected to inputs using `for` and `id`.
 - Some buttons did not have clear accessible names.
 - Some button styling had poor contrast.
 - Some links, such as arrows or short actions, needed clearer descriptions.
@@ -112,8 +103,6 @@ Based on the axe DevTools results, several UI and UX improvements were made.
 
 | Issue Found | Improvement Made | Reason |
 |---|---|---|
-| Missing page language | Added `lang="en"` to HTML pages | Helps browsers and assistive technologies identify the page language |
-| Images missing alternative text | Added descriptive `alt` text to logo images | Ensures images have meaningful accessible text |
 | Form labels not connected | Added matching `for` and `id` attributes | Makes form fields easier to understand for screen readers and keyboard users |
 | Empty or unclear buttons | Added visible button text or clearer labels | Users should not have to guess what a button does |
 | Low contrast button styling | Improved button colours and contrast | Important actions should be easy to read |
