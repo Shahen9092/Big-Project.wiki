@@ -1,9 +1,6 @@
 # Database Design
 
 This page explains the database design for our app. The database stores all important info: users, exercises, logged activities, activity sets, workout templates, goals and friendships. The structure was designed to keep data organised and ensure there was no redundancy
----
-
-# Database Diagram
 
 The diagram below shows the main tables in the database and how they are connected.
 
@@ -16,7 +13,6 @@ The diagram below shows the main tables in the database and how they are connect
 The system uses a relational database structure. Each main part of the fitness tracker is stored in its own table.
 
 The main database tables are:
-
 - `users`
 - `exercises`
 - `logged_activities`
@@ -46,7 +42,7 @@ The `users` table stores account information for each user of the system.
 
 
 **Design reason:**  
-A separate users table allows each person to have their own account and their own stored fitness data. This supports personalisation and makes sure users only see their own activities and goals.
+A separate users table allows each person to have their own account and their own stored fitness data. This makes sure users only see their own activities and goals.
 
 **Security consideration:**  
 Passwords should be stored as hashed passwords rather than plain text but we were not able to figure that out.
