@@ -6,7 +6,8 @@ This page shows the main wireframe for the fitness tracking system. The wirefram
 
 **Main Wireframe**
 
-![Fitness Tracker UI Wireframe](INSERT-WIREFRAME-IMAGE-HERE)
+<img width="1367" height="776" alt="wireframe" src="https://github.com/user-attachments/assets/e37a5987-a23a-4b6f-a2f3-4d4a0ac8c876" />
+
 
 ---
 
