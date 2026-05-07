@@ -271,9 +271,10 @@ Overall, the axe DevTools results helped identify issues that were not obvious f
 
 ---
 
-# Evidence Chain
+# Chain from Persona
 
-The design process followed this evidence chain:
+The dashboard is the main hub of the webapp, so users need to understand the buttons quickly. This links to Daniel because he has limited time and needs to log workouts without wasting time. It also links to Maya because she needs a clear interface that is not overwhelming.
 
-```text
-Persona need → Job story → Interface design → axe DevTools test → Issue found → Fix made → axe DevTools retest
+axe DevTools showed that the login, register and exercise search page also had issues such as missing page language, missing image alternative text, low contrast and a button without clear text. These problems could make the page harder to use for some users.
+
+After fixing these issues, the dashboard became clearer, easier to understand, and more accessible.
