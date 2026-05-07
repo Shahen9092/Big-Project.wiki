@@ -1,4 +1,4 @@
-[text](url)## Design Decisions
+## Design Decisions
 
 Several key design decisions were made to ensure the system is scalable and maintable, I also ensured that any design decision would be linked to a user story
 
