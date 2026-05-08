@@ -4,11 +4,11 @@
 
 **Overall Evaluation**
 
-Overall, the fitness tracking system successfully meets the main aim of the project. The webapp allows users to register, log in, search for exercises, log workout activities, view previous activities, track progress, create goals, use workout templates, and manage friends.
+Overall, the fitness tracking system successfully meets the main aim of the project. The webapp allows users to register, log in, search for exercises, log workout activities, view previous activities, track progress, create goals, use workout templates and also manage friends.
 
-The strongest part of the system is that the main features are connected through the dashboard. This makes the system easier to use because users can access the important pages from one central place instead of needing to remember lots of different routes.
+The part of the system we are most proud of is that the main features are connected through the dashboard. This makes the system easier to use because users can access the important pages from one central place instead of needing to remember lots of different routes.
 
-The system also links well to the personas and job stories created earlier in the project. For example, the exercise search feature supports Alex because he does not always know which exercises train each body part. The quick logging feature supports Daniel because he has limited time. The progress and activity history pages support Jeff and Daniel because they allow users to review previous performance.
+The system also links well to the personas and job stories created earlier in the project. For example, the exercise search feature supports Alex because he does not always know which exercises train each body part. The quick logging feature supports Daniel because he has limited time. The progress and activity history pages support Jeff and Daniel because they allow users to review previous performance. Overall, we ensured we followed the job stories and personas and had them in mind while designing our web app.
 
 ---
 
@@ -16,12 +16,12 @@ The system also links well to the personas and job stories created earlier in th
 
 | User Need | Feature Implemented | Evaluation |
 |---|---|---|
-| Users need to quickly log workouts | Log Activity page | This was successful because users can search for an exercise and record sets without needing too many steps. |
-| Beginners need help choosing exercises | Exercise search and category filter | This supports beginners because exercises can be searched by name or body part/category. |
-| Users need to review previous workouts | My Activities page | This was successful because users can view logged activities by month and see previous sessions. |
-| Users need to track progress | Progress page and dashboard stats | This helps users understand whether they are improving over time. |
-| Users need motivation | Goals and friends features | These features support motivation, although they could be developed further in the future. |
-| Users need a simple layout | Dashboard and clear navigation | The dashboard helps keep navigation simple and avoids hiding key features. |
+| Users need to quickly log workouts | Log Activity page | Successful because users can search for an exercise and record sets without needing too many steps. |
+| Beginners need help choosing exercises | Exercise search and category filter | Supports beginners because exercises can be searched by name or body part/category. |
+| Users need to review previous workouts | My Activities page | Successful because users can view logged activities by month and see previous sessions. |
+| Users need to track progress | Progress page and dashboard stats | Helps users understand whether they are improving over time. |
+| Users need motivation | Goals and friends features | Support motivation, although they could be developed further in the future. |
+| Users need a simple layout | Dashboard and clear navigation | Dashboard helps keep navigation simple and avoids hiding key features. |
 
 ---
 
@@ -38,7 +38,7 @@ The system does not fully meet every possible need for each persona, but it prov
 
 ---
 
-**Evaluation Against Job Stories**
+**Evaluation Against (some of the) Job Stories**
 
 | Job Story Area | System Feature | Evaluation |
 |---|---|---|
@@ -56,7 +56,6 @@ The system does not fully meet every possible need for each persona, but it prov
 The interface improved during development. The dashboard became the main hub of the system, which made the webapp easier to navigate. This was a good design choice because most users need quick access to the main features.
 
 The main UX strengths are:
-
 - Clear dashboard navigation
 - Simple login and registration flow
 - Exercise search and category filtering
@@ -65,7 +64,7 @@ The main UX strengths are:
 - Progress and goal tracking
 - Friends and templates included as extra features
 
-The main UX weakness is that some parts of the interface could still be more polished. For example, some pages could have better spacing, clearer visual hierarchy, or more consistent button styling. However, the overall layout is understandable and usable.
+The main UX weakness is that some parts of the interface could still be more polished. For example, some pages could have better spacing or clearer visual hierarchy. However, the overall layout is understandable and usable.
 
 ---
 
@@ -74,7 +73,6 @@ The main UX weakness is that some parts of the interface could still be more pol
 Accessibility was improved using axe DevTools testing. The before scans showed issues such as missing page language, missing alternative text, form labels not being connected properly, low contrast, and controls without clear accessible names.
 
 The main improvements made were:
-
 - Added `lang="en"` to pages
 - Added logo alternative text
 - Connected labels to form inputs using `for` and `id`
@@ -88,31 +86,30 @@ These improvements made the interface more accessible and reduced the chance of 
 
 **Pilot Study Evaluation**
 
-The first pilot study helped identify usability issues. The main problems were that some buttons were difficult to read and users could not undo deletion.
+The first pilot study helped identify usability issues. The main problems were that you could not edit a task and users could not undo deletion.
 
 The second pilot showed improvement after fixes were made.
 
 | Task | Original Mean Time | Second Pilot Time | Improvement |
 |---|---:|---:|---:|
 | Undo Deleted Task | 18.5s | 7.4s | 11.1s faster |
-| Readability / Button Contrast | 19.7s | 14.9s | 4.8s faster |
+| Edit Task | 24.8s | 18.6s | 6.2s faster |
 
 This shows that the changes were useful because users completed the tasks faster after improvements were made.
 
 The undo delete feature was especially successful because it made the system more forgiving. Instead of users having to recreate deleted work manually, they could recover from mistakes more easily.
+
+The edit task feature also improved the system because users could update an existing task directly instead of deleting it and creating it again. This reduced repeated work and made task management quicker.
 
 ---
 
 **Testing Evaluation**
 
 Automated tests were added under:
-
-```text
 app/src/test/kotlin/
-```
+
 
 The tests covered:
-
 - Page rendering
 - Login and register forms
 - Dashboard content
@@ -122,9 +119,9 @@ The tests covered:
 - Edge cases
 - Basic security checks
 
-The most useful tests were the important edge case tests because they checked behaviour such as empty activity lists, invalid values, and script tags in notes. This helped show that the system considered more than just normal inputs.
+The most useful tests were the important edge case tests because they checked behaviour such as empty activity lists and invalid values.
 
-One limitation is that database testing was not as complete as it could have been. In the future, I would add more integration tests to check saving, editing, and deleting records directly in a test database.
+One limitation is that database testing was not as complete as it could have been. In the future, I would add more integration tests to editing and deleting records directly in a test database.
 
 ---
 
@@ -133,7 +130,6 @@ One limitation is that database testing was not as complete as it could have bee
 The project used a clear structure with separate areas for routes, pages, database tables, and models. This made the project easier to understand and maintain.
 
 The main technical strengths were:
-
 - Routes were separated by feature
 - Pages were separated into rendering files
 - Database tables were clearly structured
@@ -152,13 +148,13 @@ Another good decision was using separate tables for workout templates and templa
 
 Several parts of the project went well.
 
-Firstly, the system developed beyond a very basic tracker. It includes workout logging, activity history, progress, goals, templates, friends, and a personal trainer feature. This makes the system feel more complete.
+Firstly, the system developed far further than a basic tracker . It includes workout logging, activity history, progress, goals, templates, friends and a personal trainer feature. This makes the system feel more complete.
 
-Secondly, the documentation became much stronger because pages such as personas, job stories, database design, class diagram, wireframe, UX testing, and testing were all linked together.
+Secondly, the documentation became much stronger because pages such as personas, job stories, database design, class diagram, wireframe, UX testing and testing were all linked together. I made sure to always bring up user stories and fulfilling those were a priority.
 
-Thirdly, the second pilot showed measurable improvement. This was useful because it proved that the changes were not just cosmetic but actually improved usability.
+Thirdly, the second pilot showed measurable improvement. This was useful because it proved that the changes were not just subjective cosmetics but actually improved usability.
 
-Finally, adding automated tests improved confidence in the code because important page content and helper functions could be checked quickly.
+Finally, adding automated tests improved confidence in the code because we could check if any changes would cause any problems.
 
 ---
 
@@ -177,23 +173,21 @@ The UI could also be made more consistent. Although the pages are usable, some s
 **Limitations**
 
 The final system has some limitations.
-
 - The personal trainer feature could be more advanced.
 - The friends feature could include more interaction, such as shared activity feeds.
+- Passwords were not hashed
 - The progress page could include more graph options.
 - More security testing could be added.
 - More database integration tests could be written.
 - The UI could be polished further.
-- The system may need stronger validation for all form inputs.
 
-These limitations do not stop the system from working, but they show areas where the project could be improved in the future.
+These limitations do not stop the system from working, but would definitely improve it.
 
 ---
 
 **Future Improvements**
 
 If I continued developing the system, I would improve it by adding:
-
 - More detailed progress graphs
 - Better goal completion tracking
 - Stronger password hashing and account security
