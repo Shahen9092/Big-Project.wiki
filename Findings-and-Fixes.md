@@ -20,6 +20,8 @@ This section explains the fixes selected from the pilot study findings. The chos
 **Finding:**  
 Undo deletion missing.
 
+<img width="351" height="243" alt="noedit" src="https://github.com/user-attachments/assets/3aaffcfb-17df-489e-81a3-871ba9fba128" />
+
 **Source:**  
 Metrics table and participant notes.
 
@@ -42,7 +44,12 @@ This was frustrating for users and made the system slower to use. It was especia
 
 Adding an undo delete button improves the system because it gives users a way to recover from mistakes. This makes the interface more forgiving, accessible.
 
+<img width="351" height="243" alt="withedit" src="https://github.com/user-attachments/assets/b38b19af-1012-4a34-afbc-f3c9588f0965" />
+
+
 The undo feature also gives users more confidence when using the system because mistakes are no longer permanent.
+
+
 ---
 
 ## Fix 2: Add a Clear Edit Task Feature
