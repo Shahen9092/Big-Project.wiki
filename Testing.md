@@ -4,9 +4,9 @@ This page explains the testing carried out for the fitness tracking system. Test
 
 The tests were added inside the source code under:
 
-```text
+
 app/src/test/kotlin/
-```
+
 
 
 ---
@@ -16,7 +16,6 @@ app/src/test/kotlin/
 The aim of testing was to check that the main features of the webapp worked as expected.
 
 The testing focused on:
-
 - Page rendering
 - Route behaviour
 - Form structure
@@ -24,7 +23,6 @@ The testing focused on:
 - Helper functions
 - Empty data handling
 - Invalid input handling
-- Basic security concerns, such as script injection in user notes
 
 This was important because the system is intended for users, so it should behave safely and clearly even when something unexpected happens.
 
@@ -38,16 +36,16 @@ The automated tests were organised into separate files.
 app/src/test/kotlin/org/example/testing/pages/ActivityPagesTest.kt
 app/src/test/kotlin/org/example/testing/pages/LoginRegisterPageTest.kt
 app/src/test/kotlin/org/example/testing/pages/DashboardPageTest.kt
-app/src/test/kotlin/org/example/testing/pages/IMPORTANT_TESTS.kt
-app/src/test/kotlin/org/example/testing/routes/RouteTest.kt
+app/src/test/kotlin/org/example/testing/IMPORTANT_TESTS.kt
+app/src/test/kotlin/org/example/testing/RouteTest.kt
 ```
 
 | Test File | Purpose |
 |---|---|
-| `ActivityPagesTest.kt` | Tests activity pages, activity display, date formatting, month formatting, and search page output |
-| `LoginRegisterPageTest.kt` | Tests login and registration pages, including form fields and accessibility improvements |
+| `ActivityPagesTest.kt` | Tests activity pages, activity display, date formatting, month formatting and search page output |
+| `LoginRegisterPageTest.kt` | Tests login and registration pages|
 | `DashboardPageTest.kt` | Tests the dashboard page, main navigation cards, stats, and personal records |
-| `IMPORTANT_TESTS.kt` | Tests important edge cases, validation behaviour, and security-related inputs |
+| `IMPORTANT_TESTS.kt` | Tests edge cases, validation behaviour, and security-related inputs |
 | `RouteTest.kt` | Tests that important Ktor routes return the expected pages |
 
 ---
@@ -134,26 +132,14 @@ These tests checked:
 
 - Login page has required username and password fields
 - Register page has required account fields
-- Password guidance is displayed
-- Invalid date/month values do not crash helper functions
+- Password stipulations is displayed
+- Invalid date or month values do not crash helper functions
 - Empty activity lists are handled safely
 - Exercise search handles empty search input
 - Exercise search handles special characters safely
-- Activity notes containing script tags are escaped
 
 This was important because users may enter unexpected input, and the system should handle this safely.
 
----
-
-**Security-Related Testing**
-
-One security-related test checked that activity notes containing script tags were escaped before being displayed.
-
-Example risky input:
-
-```html
-<script>alert('bad')</script>
-```
 
 The test checks that this is not rendered directly as real HTML.
 
@@ -184,7 +170,7 @@ Manual testing was also used alongside automated testing.
 | Use templates | User can create and use workout templates |
 | Use friends | User can view and manage the friends area |
 
-Manual testing was useful because it checked the full user flow, while automated tests checked specific parts of the code.
+Manual testing was useful because it checked what the user would typically exeperience, while automated tests checked specific parts of the code.
 
 
 ---
@@ -194,23 +180,28 @@ Manual testing was useful because it checked the full user flow, while automated
 Some tests failed during development. This was useful because it showed that the tests were actually checking the code properly.
 
 Tests failed when:
-
 - the expected page language was missing
 - route behaviour did not match the test expectation
 - invalid date/month expectations did not match the helper function output
-- duplicate test classes were accidentally created
+
 
 <img width="951" height="545" alt="testfailed" src="https://github.com/user-attachments/assets/138024f1-4085-4bf0-8e29-c07c1a834b25" />
 
-These failures were fixed by updating the code or correcting the tests to match the real behaviour of the system.
+These are tests I had written beforehand that after development had to fix.
 
 ---
 
 **Testing Reflection**
 
-The testing process helped identify issues that may not have been obvious from just using the webapp manually.
+The testing process helped identify issues that may not have been obvious and got me to think on ideas on way to try to break our webapp.
 
-The page tests helped confirm that important content was still being rendered correctly. The accessibility-related tests helped protect the fixes made after axe DevTools testing. The route tests helped check that core pages were reachable through the correct URLs. The important tests checked edge cases such as empty activity lists, invalid values, and unsafe user input.
+The page tests helped confirm that important content was still being rendered correctly. 
 
-One limitation is that not every route and database interaction was fully tested. In future development, more integration tests could be added for database actions such as creating users, saving activities, updating goals, and deleting records.
+The accessibility-related tests helped protect the fixes made after axe DevTools testing. 
+
+The route tests helped check that core pages were reachable through the correct URLs. 
+
+The important tests checked edge cases such as empty activity lists, invalid values and user input that could potentially break our code.
+
+One limitation is that not every route and database interaction was fully tested. In future development, more tests could be added that are more based around our databases such as creating users, saving activities, updating goals and deleting records.
 
