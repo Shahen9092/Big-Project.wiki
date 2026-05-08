@@ -40,18 +40,14 @@ When a task was deleted, the system immediately removed it with no way to recove
 
 This was frustrating for users and made the system slower to use. It was especially difficult for keyboard-only users because they had to navigate back through the page and recreate the deleted task manually.
 
-Adding an undo delete button improves the system because it gives users a way to recover from mistakes. This makes the interface more forgiving, accessible, and easier to use.
+Adding an undo delete button improves the system because it gives users a way to recover from mistakes. This makes the interface more forgiving, accessible.
 
-The undo feature also gives users more confidence when using the system because mistakes are no longer permanent. This reduces frustration and makes the task management process feel safer.
-
+The undo feature also gives users more confidence when using the system because mistakes are no longer permanent.
 ---
 
 ## Fix 2: Add a Clear Edit Task Feature
 
 **Finding:**  
-Edit task feature missing.
-
-**Linked Finding:**  
 Edit task feature missing.
 
 **Source:**  
@@ -76,18 +72,6 @@ This issue affects usability because users expect an edit option to be available
 
 Adding a clear edit task feature improves the system because users can change existing tasks without starting again. This reduces repeated work, gives users more control, and makes the interface feel more complete.
 
-The edit feature also supports a more consistent user experience because users can manage their tasks through clear actions: create, view, edit, and delete.
-
----
-
-## Why These Fixes Were Prioritised
-
-The undo delete button was prioritised because it had the highest priority score and caused the most frustration during the pilot study. Users had no way to recover from accidental deletion, which meant they had to repeat work manually.
-
-The edit task feature was also selected because it directly affected task management. Users should be able to correct or update a task without deleting it and starting again. Even though its priority score was slightly lower than the undo issue, it still had a clear impact on efficiency and user control.
-
-Together, these fixes improve the system by making it easier for users to correct mistakes and manage tasks properly.
-
 ---
 
 ## Expected Improvement
@@ -108,4 +92,4 @@ After adding these fixes, users should be able to complete task management actio
 
 The findings showed that users struggled most when they made mistakes or wanted to change existing tasks. The two selected fixes address this directly.
 
-The undo delete button helps users recover from accidental deletion, while the edit task feature helps users make changes without starting again. These improvements make the system more efficient, more forgiving, and easier to use.
+The undo delete button helps users recover from accidental deletion, while the edit task feature helps users make changes without starting again. These improvements make the system more efficient and easier to use.
