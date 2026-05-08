@@ -11,7 +11,7 @@
 
 ## Fixes To Implement
 
-This section explains the fix selected from the pilot study findings. The chosen fix is based on the evidence collected from the participant notes and the metrics table.
+This section explains the fixes selected from the pilot study findings. The chosen fixes are based on the evidence collected from the participant notes and the metrics table.
 
 ---
 
@@ -36,48 +36,76 @@ This issue had a high impact because accidental deletion is a common user mistak
 **Effort:** 2  
 **Priority:** 8  
 
-
 When a task was deleted, the system immediately removed it with no way to recover it. This meant that if a user accidentally deleted the wrong task, they had to manually retype the task again.
 
 This was frustrating for users and made the system slower to use. It was especially difficult for keyboard-only users because they had to navigate back through the page and recreate the deleted task manually.
 
 Adding an undo delete button improves the system because it gives users a way to recover from mistakes. This makes the interface more forgiving, accessible, and easier to use.
 
-
+The undo feature also gives users more confidence when using the system because mistakes are no longer permanent. This reduces frustration and makes the task management process feel safer.
 
 ---
 
-## Fix 2: Improve Button Contrast
+## Fix 2: Add a Clear Edit Task Feature
 
 **Finding:**  
-Delete button and search area were difficult to read or identify.
+Edit task feature missing.
 
-**Linked Findings:**  
-Delete button difficult to read.  
-Search task difficult to read.
+**Linked Finding:**  
+Edit task feature missing.
 
 **Source:**  
-Participant 1 notes and metrics table.
+Metrics table, mean time 24.8 seconds.
 
 **Evidence:**  
-Participant 1 asked, “Does that say delete?”, showing that the delete button was not clear enough. Participants also took longer than expected on the search task, with a mean completion time of 14.1 seconds compared to the target time of 10-12 seconds. This suggests that important interface elements were not visually clear enough.
+The edit task had a mean completion time of 24.8 seconds, which was higher than the target time of 15-20 seconds. Users had to manually change or recreate a task because there was no clear edit feature. This made the task slower and more frustrating than it needed to be.
 
 **Relevant WCAG:**  
-1.4.3 Contrast Minimum Level AA  
-1.4.4 Resize Text Level AA
+3.2.4 Consistent Identification Level AA
 
 **Impact:**  
-This issue had a high impact because users need to clearly see buttons, labels, and search features to complete tasks efficiently. If buttons are difficult to read, users may hesitate, make mistakes, or take longer to complete basic actions.
+This issue had a high impact because editing is a common action. If users make a typo or want to change task details, they should be able to update the task directly instead of deleting it and creating a new one.
 
-**Inclusion:** 5  
+**Inclusion:** 3  
 **Effort:** 2  
-**Priority:** 8  
+**Priority:** 6  
 
+During the pilot study, users struggled when they wanted to change an existing task. Instead of being able to edit the task directly, they had to delete it and recreate it. This increased the time taken to complete the task and made the system feel less efficient.
 
-During the pilot study, some interface elements were not clear enough for users. The delete button was difficult to read, and the search feature was not immediately obvious. This made the system slower to use and caused hesitation during tasks.
+This issue affects usability because users expect an edit option to be available when managing items. Without an edit feature, small changes become more time-consuming than necessary. This can be especially frustrating if the user only needs to fix a typo or update a small detail.
 
-This issue affects usability because users should not have to spend extra time working out what a button says or where a search feature is located. It also affects accessibility because low contrast or unclear labels can make the system harder to use for people with visual difficulties or users relying on quick scanning.
+Adding a clear edit task feature improves the system because users can change existing tasks without starting again. This reduces repeated work, gives users more control, and makes the interface feel more complete.
 
-Improving contrast and making the search field more visible helps users understand the interface faster. It also reduces the chance of users clicking the wrong button or missing important features.
+The edit feature also supports a more consistent user experience because users can manage their tasks through clear actions: create, view, edit, and delete.
 
+---
 
+## Why These Fixes Were Prioritised
+
+The undo delete button was prioritised because it had the highest priority score and caused the most frustration during the pilot study. Users had no way to recover from accidental deletion, which meant they had to repeat work manually.
+
+The edit task feature was also selected because it directly affected task management. Users should be able to correct or update a task without deleting it and starting again. Even though its priority score was slightly lower than the undo issue, it still had a clear impact on efficiency and user control.
+
+Together, these fixes improve the system by making it easier for users to correct mistakes and manage tasks properly.
+
+---
+
+## Expected Improvement
+
+After adding these fixes, users should be able to complete task management actions more efficiently.
+
+| Fix | Expected Improvement |
+|---|---|
+| Undo Delete Button | Users can recover deleted tasks quickly instead of recreating them manually |
+| Edit Task Feature | Users can update existing tasks without deleting and rewriting them |
+| Clear task actions | Users have more control over their task list |
+| Reduced repeated work | Users spend less time correcting mistakes |
+| More forgiving interface | Mistakes become easier to recover from |
+
+---
+
+## Summary
+
+The findings showed that users struggled most when they made mistakes or wanted to change existing tasks. The two selected fixes address this directly.
+
+The undo delete button helps users recover from accidental deletion, while the edit task feature helps users make changes without starting again. These improvements make the system more efficient, more forgiving, and easier to use.
