@@ -204,8 +204,8 @@ The most important future improvement would be stronger security and validation,
 
 **Summary**
 
-The fitness tracking system meets the main goals of the project. It allows users to log workouts, search exercises, view activity history, track progress, create goals, use templates, and manage friends.
+The fitness tracking system meets the main goals of the project. It allows users to log workouts, search exercises, view activity history, track progress, create goals, use templates and also manage friends.
 
 The strongest evidence of improvement comes from the second pilot and axe DevTools testing, which showed that usability and accessibility issues were identified and fixed.
 
-Although there are still limitations, the final system is functional, user-centred, and maintainable. The project also shows evidence of design planning, testing, evaluation, and reflection.
+Although there are still limitations, the final system is functional and maintainable.
