@@ -27,4 +27,4 @@
 ## Summary
 - Overall, using GitHub branches and organised folders helped us manage the project better.
 - It made teamwork easier because everyone had their own space to work.
-- It also helped keep the project structure clearer as the project became larger.
+- It also helped keep the project structure clearer..
