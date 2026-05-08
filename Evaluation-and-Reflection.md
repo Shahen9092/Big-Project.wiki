@@ -208,18 +208,6 @@ The most important future improvement would be stronger security and validation,
 
 ---
 
-**Personal Reflection**
-
-This project helped me understand how important it is to link design decisions to actual user needs. At the start, it is easy to focus mostly on features, but the personas and job stories made it clearer why each feature should exist.
-
-I also learned that testing is not just about checking if the happy path works. It is also about checking what happens when data is missing, invalid, or unexpected. This was useful because it made me think more carefully about how users might actually interact with the system.
-
-The accessibility testing was also useful because some issues were not obvious just by looking at the page. For example, a label can look correct visually but still not be properly connected to an input. This showed me that accessibility needs to be checked properly rather than assumed.
-
-Overall, I think the project was successful because it produced a working system with clear user-centred design, testing evidence, and improvements based on feedback.
-
----
-
 **Summary**
 
 The fitness tracking system meets the main goals of the project. It allows users to log workouts, search exercises, view activity history, track progress, create goals, use templates, and manage friends.
