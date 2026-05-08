@@ -20,7 +20,7 @@ This section explains the fixes selected from the pilot study findings. The chos
 **Finding:**  
 Undo deletion missing.
 
-<img width="351" height="243" alt="noedit" src="https://github.com/user-attachments/assets/3aaffcfb-17df-489e-81a3-871ba9fba128" />
+<img width="351" height="243" alt="noundo" src="https://github.com/user-attachments/assets/f6ba96db-4518-43f7-a4b4-74bc8e6133c2" />
 
 **Source:**  
 Metrics table and participant notes.
@@ -44,8 +44,7 @@ This was frustrating for users and made the system slower to use. It was especia
 
 Adding an undo delete button improves the system because it gives users a way to recover from mistakes. This makes the interface more forgiving, accessible.
 
-<img width="351" height="243" alt="withedit" src="https://github.com/user-attachments/assets/b38b19af-1012-4a34-afbc-f3c9588f0965" />
-
+<img width="351" height="243" alt="withundo" src="https://github.com/user-attachments/assets/c4e135d8-73b5-4a95-99be-1c2616d12952" />
 
 The undo feature also gives users more confidence when using the system because mistakes are no longer permanent.
 
@@ -56,6 +55,8 @@ The undo feature also gives users more confidence when using the system because 
 
 **Finding:**  
 Edit task feature missing.
+
+<img width="351" height="243" alt="noedit" src="https://github.com/user-attachments/assets/d0dc9323-ab90-4e56-880c-6860c6230a2b" />
 
 **Source:**  
 Metrics table, mean time 24.8 seconds.
@@ -76,6 +77,8 @@ This issue had a high impact because editing is a common action. If users make a
 During the pilot study, users struggled when they wanted to change an existing task. Instead of being able to edit the task directly, they had to delete it and recreate it. This increased the time taken to complete the task and made the system feel less efficient.
 
 This issue affects usability because users expect an edit option to be available when managing items. Without an edit feature, small changes become more time-consuming than necessary. This can be especially frustrating if the user only needs to fix a typo or update a small detail.
+
+<img width="351" height="243" alt="withedit" src="https://github.com/user-attachments/assets/94099f1f-8922-4f7f-b563-e0088322ea9e" />
 
 Adding a clear edit task feature improves the system because users can change existing tasks without starting again. This reduces repeated work, gives users more control, and makes the interface feel more complete.
 
