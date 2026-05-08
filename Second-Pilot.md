@@ -1,6 +1,6 @@
 # Second Pilot
 
-This second pilot was carried out to check whether the new **undo delete button** and clear **edit task feature** improved the site after the first pilot study. The main focus was whether users could recover a deleted task more quickly and edit an existing task without having to delete and recreate it.
+This second pilot was carried out to check whether the new undo delete button and edit task feature improved the site and if it made the webapp easier to navigate for the average user. The main focus was whether users could recover a deleted task more quickly and edit an existing task without having to delete and recreate it.
 
 ---
 
@@ -23,10 +23,9 @@ Used keyboard and mouse to access the webapp.
 - After deleting a task, the participant noticed the undo option without needing help.
 - The participant was able to recover the deleted task much faster than in the first pilot.
 - The participant said the feature made the system feel safer because mistakes could be corrected.
-- Participant 1 also found the new edit task option clear and easy to understand.
+- Participant 1 also found the new edit task option to be easy to understand.
 - The participant was able to update an existing task without deleting it and creating a new one.
 - No visible frustration was observed during the undo delete or edit task.
-- The task flow was smoother because the participant did not need to manually recreate deleted or edited tasks.
 
 **Metrics:**
 
